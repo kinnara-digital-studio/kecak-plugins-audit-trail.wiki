@@ -27,7 +27,7 @@ Now, every time data row is being saved, the values will be captured in table `a
 
 # Form Data Audit Trail Multirow Form Binder
 
-Load data from table `app_form_data_audit_trail` as FormRowSet that ready to be consumed by form elements
+Load data from table `app_form_data_audit_trail` as FormRowSet that ready to be consumed by form elements. Data will be filtered by __Application ID__, __Version__, __Form Table__, and __Primary Key__
 
 ## Plugin Properties
 N/A
